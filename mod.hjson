@@ -1,0 +1,7 @@
+name: "extended-ui"
+displayName: "Extended-UI"
+author: "v8 Remake"
+description: "Crash-safe Mindustry v8 (build 150+) remake of Extended UI for mobile & desktop. Adds crafter/factory progress bars, bottleneck efficiency bars, v8-safe unit health/shield bars, global power HUD, core resource counter, lazy zoom-adaptive map ore & liquid filter toggles, live unit-tier pathfinding overlay, and extended zoom."
+version: "1.2.0"
+minGameVersion: "150"
+hidden: true
